@@ -37,7 +37,7 @@ export default function Projects() {
   const visible = showAll ? list : list.slice(0, INITIAL);
 
   return (
-    <Section id="work" eyebrow="Selected work" title={<>Websites I've <span className="text-gradient">helped build</span>.</>} className="bg-bg-soft">
+    <Section id="work" eyebrow="Selected work" title={<>Sample websites I've <span className="text-gradient">helped build</span>.</>} className="bg-bg-soft">
       <Reveal>
         <div className="-mt-6 mb-10 flex flex-wrap gap-2">
           {projectCategories.map((c) => (

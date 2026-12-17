@@ -1,6 +1,6 @@
 # Geremy Gonzales — Portfolio
 
-Personal portfolio site: profile, skills, experience timeline and 38 client websites.
+Personal portfolio site: profile, skills, experience timeline and sample client websites.
 
 **Live:** https://g3remygonzales-cell.github.io/profile/
 

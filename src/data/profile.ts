@@ -15,7 +15,7 @@ export const profile = {
 
 export const stats = [
   { value: 10, suffix: '+', label: 'Years of experience' },
-  { value: 38, suffix: '', label: 'Websites delivered' },
+  { value: 80, suffix: '+', label: 'Websites delivered' },
   { value: 3, suffix: '', label: 'Companies' },
   { value: 40, suffix: '+', label: 'Tools & technologies' },
 ];

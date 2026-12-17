@@ -137,7 +137,7 @@ export default function Hero() {
               transition={{ delay: 1.3 }}
               className="absolute -right-2 top-10 hidden rounded-2xl sm:block border border-line bg-card/90 px-4 py-3 shadow-xl backdrop-blur sm:-right-8"
             >
-              <p className="font-display text-2xl font-bold text-gradient">38</p>
+              <p className="font-display text-2xl font-bold text-gradient">80+</p>
               <p className="text-xs text-muted">Sites shipped</p>
             </motion.div>
           </motion.div>
