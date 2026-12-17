@@ -86,7 +86,7 @@ export default function Hero() {
           </motion.p>
 
           <motion.p variants={item} className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-muted lg:mx-0">
-            I build fast, polished and maintainable websites. 10+ years turning designs into pixel-perfect, user-focused experiences for clients around the world.
+            I build fast, polished and maintainable websites. 13+ years turning designs into pixel-perfect, user-focused experiences for clients around the world.
           </motion.p>
 
           <motion.div variants={item} className="mt-10 flex flex-wrap items-center justify-center gap-4 lg:justify-start">
@@ -128,7 +128,7 @@ export default function Hero() {
               transition={{ delay: 1.1 }}
               className="absolute -left-4 bottom-10 hidden rounded-2xl sm:block border border-line bg-card/90 px-4 py-3 shadow-xl backdrop-blur sm:-left-10"
             >
-              <p className="font-display text-2xl font-bold text-gradient">10+</p>
+              <p className="font-display text-2xl font-bold text-gradient">13+</p>
               <p className="text-xs text-muted">Years experience</p>
             </motion.div>
             <motion.div

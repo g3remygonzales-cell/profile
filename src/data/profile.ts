@@ -10,11 +10,11 @@ export const profile = {
   email: 'g3remy.gonzales@gmail.com',
   linkedin: 'https://www.linkedin.com/in/geremy-gonzales-b52984114/',
   summary:
-    'Experienced Senior Front-end Web Developer with 10+ years of experience in designing, developing, testing, and maintaining software applications. Strong expertise in front-end technologies, UI/UX implementation, API integration, and collaborating with cross-functional teams to deliver scalable, user-focused solutions. Adept at building clean, maintainable code and optimizing application performance to meet business and user needs.',
+    'Experienced Senior Front-end Web Developer with 13+ years of experience in designing, developing, testing, and maintaining software applications. Strong expertise in front-end technologies, UI/UX implementation, API integration, and collaborating with cross-functional teams to deliver scalable, user-focused solutions. Adept at building clean, maintainable code and optimizing application performance to meet business and user needs.',
 };
 
 export const stats = [
-  { value: 10, suffix: '+', label: 'Years of experience' },
+  { value: 13, suffix: '+', label: 'Years of experience' },
   { value: 80, suffix: '+', label: 'Websites delivered' },
   { value: 3, suffix: '', label: 'Companies' },
   { value: 40, suffix: '+', label: 'Tools & technologies' },
